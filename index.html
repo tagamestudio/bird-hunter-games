@@ -1,0 +1,17 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Oyunlar · Bird Hunter Games</title><link rel="stylesheet" href="style.css"><link rel="icon" href="kus-avcisi-simge-512.png"><body><header><nav><a class="brand" href="index.html"><svg viewBox="0 0 50 40" width="43" fill="#ffb340" aria-hidden="true"><path d="M0 2l30 10 8-6 12 5-9 3-6 13-20 11 7-12-11-4-4-7 18 4L5 10Z"/></svg>Bird Hunter <span>Games</span></a><a href="index.html#oyunlar">Oyunlar</a><a href="kus-avcisi-gizlilik.html">Gizlilik</a><a href="#iletisim">İletişim</a></nav></header><main id="oyunlar"><div class="label">Oyunlarımız</div>
+<article><img class="poster" src="kus-avcisi-tanitim-1024x500-tr.png" alt="Kuş Avcısı oyun afişi">
+<div class="intro"><small>3B AKSİYON &nbsp; / &nbsp; MACERA</small><h1>Kuş Avcısı</h1>
+<p>Av köpeklerini yanına al, ormanlardan karlı dağlara uzanan bir maceraya çık. Gökyüzüne dikkat et. Sıradaki hedefin bir ejderha olabilir!</p>
+<a class="cta" href="kus-avcisi-gizlilik.html"><svg width="20" height="22" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2 2 5v6q0 5 8 9 8-4 8-9V5Z"/><path d="m6 10 3 3 5-5"/></svg> Gizlilik Politikası</a>
+</div></article>
+<section><h2>Oyundan kareler</h2><div class="gallery"><a href="kus-avcisi-ekran-01.png"><img loading="lazy" src="kus-avcisi-ekran-01.png" alt="Kuş Avcısı ekran görüntüsü 1"></a><a href="kus-avcisi-ekran-02.png"><img loading="lazy" src="kus-avcisi-ekran-02.png" alt="Kuş Avcısı ekran görüntüsü 2"></a><a href="kus-avcisi-ekran-03.png"><img loading="lazy" src="kus-avcisi-ekran-03.png" alt="Kuş Avcısı ekran görüntüsü 3"></a><a href="kus-avcisi-ekran-04.png"><img loading="lazy" src="kus-avcisi-ekran-04.png" alt="Kuş Avcısı ekran görüntüsü 4"></a><a href="kus-avcisi-ekran-05.png"><img loading="lazy" src="kus-avcisi-ekran-05.png" alt="Kuş Avcısı ekran görüntüsü 5"></a><a href="kus-avcisi-ekran-06.png"><img loading="lazy" src="kus-avcisi-ekran-06.png" alt="Kuş Avcısı ekran görüntüsü 6"></a><a href="kus-avcisi-ekran-07.png"><img loading="lazy" src="kus-avcisi-ekran-07.png" alt="Kuş Avcısı ekran görüntüsü 7"></a><a href="kus-avcisi-ekran-08.png"><img loading="lazy" src="kus-avcisi-ekran-08.png" alt="Kuş Avcısı ekran görüntüsü 8"></a></div></section></main>
+<dialog aria-label="Ekran görüntüsü"><img alt=""><div><button aria-label="Önceki">←</button><span></span><button aria-label="Sonraki">→</button><button aria-label="Kapat">×</button></div></dialog>
+<script>
+const d=document.querySelector('dialog'),pics=[...document.querySelectorAll('.gallery a')],buttons=d.querySelectorAll('button')
+let n=0
+function show(i){n=(i+pics.length)%pics.length;d.firstChild.src=pics[n].href;d.firstChild.alt=pics[n].firstChild.alt;d.querySelector('span').textContent=(n+1)+' / '+pics.length}
+pics.forEach((p,i)=>p.onclick=e=>{if(!d.showModal||e.ctrlKey||e.metaKey)return;e.preventDefault();show(i);d.showModal()})
+buttons[0].onclick=()=>show(n-1);buttons[1].onclick=()=>show(n+1);buttons[2].onclick=()=>d.close()
+d.onclick=e=>{if(e.target===d)d.close()}
+d.onkeydown=e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)}
+</script><footer id="iletisim"><div>© Bird Hunter Games</div><a href="mailto:t.u.n.a159@outlook.com">✉ &nbsp;t.u.n.a159@outlook.com</a></footer></body></html>
